@@ -1,0 +1,52 @@
+/* Card cleanup */
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+/* Header form */
+.form-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+/* Input width control */
+.form-row .p-inputnumber {
+  width: 160px;
+}
+
+/* Buttons alignment */
+.form-row .p-button {
+  height: 40px;
+}
+
+/* Table wrapper */
+.table-wrapper {
+  margin-top: 1rem;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* DataTable polish */
+.p-datatable {
+  font-size: 0.9rem;
+}
+
+.p-datatable thead th {
+  background: #f4f6f8;
+  font-weight: 600;
+  text-align: center;
+}
+
+.p-datatable tbody td {
+  text-align: center;
+}
+
+/* Actions buttons spacing */
+.p-datatable .p-button {
+  padding: 0.3rem 0.6rem;
+}
